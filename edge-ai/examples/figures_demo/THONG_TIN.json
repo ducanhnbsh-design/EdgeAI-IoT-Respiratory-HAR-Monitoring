@@ -1,0 +1,8 @@
+{
+  "origin": "SYNTHETIC",
+  "output_records": 361,
+  "rr_samples": 361,
+  "hr_samples": 121,
+  "wave_samples": 3490,
+  "note": "Không có tham chiếu độc lập trong nguồn này: không tính MAE/Bland–Altman/độ chính xác chẩn đoán."
+}

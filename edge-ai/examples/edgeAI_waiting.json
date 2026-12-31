@@ -1,0 +1,62 @@
+{
+  "version": "3.0",
+  "type": "assessment",
+  "timestamp": "2026-10-29T21:54:11.621+07:00",
+  "datetime_local": "29/10/2026 21:54:11",
+  "subject_id": "NGUOI_DUNG_01",
+  "device_id": "ESP32_01",
+  "hub_session": "62b367569b58499db6f262dae78d7d7f",
+  "seq": 1,
+  "data_origin": "SYNTHETIC",
+  "action": "CHUA_RO",
+  "action_stable_s": null,
+  "rr_window_mixed": null,
+  "assessment_state": "CHUA_DANH_GIA",
+  "respiration": {
+    "rate_bpm": null,
+    "low_limit_bpm": null,
+    "high_limit_bpm": null,
+    "rate_status": "CHUA_DU_DU_LIEU",
+    "regularity": "CHUA_DU_DU_LIEU",
+    "assessment_state": "CHUA_DANH_GIA",
+    "fresh": false,
+    "age_ms": null,
+    "reasons": [
+      "TU_THE_CHUA_ON_DINH_HOAC_CHUA_RO",
+      "CUA_SO_RR_TRON_TU_THE_HOAC_CHUA_XAC_DINH",
+      "CSI_THIEU_HOAC_CHAT_LUONG_HAN_CHE",
+      "RR_THIEU_CU_HOAC_DANG_GIU_GIA_TRI"
+    ],
+    "raw_bpm": null,
+    "held": false
+  },
+  "heart_rate": {
+    "rate_bpm": null,
+    "low_limit_bpm": null,
+    "high_limit_bpm": null,
+    "rate_status": "CHUA_DU_DU_LIEU",
+    "regularity": "CHUA_DU_DU_LIEU",
+    "assessment_state": "CHUA_DANH_GIA",
+    "fresh": false,
+    "age_ms": null,
+    "reasons": [
+      "TU_THE_CHUA_ON_DINH_HOAC_CHUA_RO",
+      "HR_THIEU_CU_HOAC_KHONG_HOP_LE",
+      "CHUA_XAC_MINH_GIAI_MA_MIBAND",
+      "CHUA_XAC_MINH_THOI_DIEM_DO_HR",
+      "NGUONG_HR_THAM_CHIEU_CHUA_CA_NHAN_HOA"
+    ],
+    "regularity_reason": "KHONG_CO_DU_LIEU_TUNG_NHIP"
+  },
+  "data_updated": {
+    "respiration": false,
+    "heart_rate": false
+  },
+  "source_keys": {
+    "rr_session": null,
+    "rr_seq": null,
+    "hr_session": null,
+    "hr_seq": null,
+    "hr_received_at": null
+  }
+}

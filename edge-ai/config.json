@@ -1,0 +1,93 @@
+{
+  "mqtt": {
+    "host": "127.0.0.1",
+    "port": 1883,
+    "username": "",
+    "password_env": "EDGEAI_MQTT_PASSWORD",
+    "rr_topic": "edgeRR",
+    "hr_topic": "heart_rate/data",
+    "output_topic": "edgeAI",
+    "output_qos": 0,
+    "retain": false,
+    "max_payload_bytes": 262144
+  },
+  "subject": {
+    "id": "NGUOI_DUNG_01",
+    "age_years": null,
+    "profile": "PHUC_HOI_SAU_DOT_QUY",
+    "rx_device_id": "ESP32_01"
+  },
+  "ble": {
+    "enabled": true,
+    "mac": "00:00:00:00:00:00",
+    "device_id": "MIBAND5_01",
+    "min_publish_interval_s": 2.0,
+    "allow_legacy_advertisement_decoder": true,
+    "decoder_validated_by_user": false,
+    "suspect_values": [
+      166
+    ]
+  },
+  "analysis": {
+    "publish_interval_s": 1.0,
+    "window_s": 60,
+    "rr_stale_s": 5,
+    "hr_stale_s": 20,
+    "wave_stale_s": 5,
+    "spectrum_stale_s": 30,
+    "max_result_age_ms": 3000,
+    "rr_low_reference_bpm": 12,
+    "rr_upper_limits_bpm": {
+      "NAM": 21,
+      "NGOI": 23.5,
+      "DUNG": 24.5,
+      "DI_BO": 26
+    },
+    "hr_rest_low_bpm": 60,
+    "hr_rest_high_bpm": 100,
+    "hr_walk_high_bpm": null,
+    "research_cycle_cv_threshold": 0.25,
+    "minimum_cycle_span_s": 20,
+    "minimum_cycles": 5
+  },
+  "ai": {
+    "enabled": true,
+    "provider": "ollama",
+    "url": "http://127.0.0.1:11434/api/chat",
+    "model": "qwen3:1.7b",
+    "interval_s": 300,
+    "timeout_s": 90,
+    "allow_demo": false
+  },
+  "web": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "storage": {
+    "root": "data",
+    "queue_capacity": 1024
+  },
+  "assessment": {
+    "pose_stable_s": 15,
+    "confirmation_s": 10,
+    "max_rr_observation_gap_s": 2.5,
+    "rr_min_csi_pct": 80,
+    "rr_max_gap_ms": 500,
+    "rr_min_filter_good_s": 50,
+    "hr_rest_limits_bpm": [
+      60,
+      100
+    ],
+    "hr_walk_limits_bpm": [
+      null,
+      null
+    ],
+    "hr_limits_confirmed_by_clinician": false
+  },
+  "review": {
+    "interval_s": 300,
+    "minimum_assessed_fraction": 0.8,
+    "max_accounted_gap_s": 1.5
+  }
+}

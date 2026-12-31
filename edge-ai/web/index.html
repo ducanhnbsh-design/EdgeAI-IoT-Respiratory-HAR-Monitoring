@@ -1,0 +1,19 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hệ thống ước lượng nhịp thở tại biên · edgeAI</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><div class="eyebrow">THEO DÕI HÔ HẤP & NHỊP TIM</div><h1>Hệ thống ước lượng nhịp thở tại biên</h1><p>Mi Band 5 · ESP32 · Phân tích tại máy tính</p><span id="link">Đang kết nối</span></header>
+<main><div id="banner" class="notice">Đang chờ dữ liệu. Đây là hệ thống nghiên cứu, chưa xác nhận lâm sàng.</div>
+<section class="cards"><article><label>Nhịp thở RX</label><strong id="rr">—</strong><small id="rrState">Chưa có dữ liệu</small></article><article><label>Nhịp tim Mi Band</label><strong id="hr">—</strong><small id="hrState">Chưa xác minh giải mã</small></article><article><label>Tư thế RX báo</label><strong id="pose">—</strong><small id="limit">Ngưỡng thử nghiệm</small></article><article><label>Độ đầy đủ sóng nhận được</label><strong id="coverage">—</strong><small id="ages">Tuổi dữ liệu: —</small></article></section>
+<section class="review"><h2>Nhận xét AI</h2><p id="ai">Chưa phân tích</p><small id="aiMeta"></small><p id="quality"></p></section>
+<section class="grid">
+<article class="panel"><h2>Nhịp thở theo thời gian</h2><canvas id="rrChart"></canvas><small>Giá trị RX · Đường ngưỡng là cấu hình dự án</small></article>
+<article class="panel"><h2>Nhịp tim theo thời gian</h2><canvas id="hrChart"></canvas><small>BPM nhận được · Không phải HRV hay ECG</small></article>
+<article class="panel wide"><h2>Dao động CSI và đỉnh–đáy ứng viên</h2><canvas id="csiChart"></canvas><small>Biên độ tương đối đã lọc tại RX · Không quy đổi thành luồng khí</small></article>
+<article class="panel"><h2>Gia tốc ba trục</h2><canvas id="accChart"></canvas><small>AX xanh · AY cam · AZ lục · Đơn vị g</small></article>
+<article class="panel"><h2>Phổ công suất CSI</h2><canvas id="spectrumChart"></canvas><small id="specMeta">Chưa có phổ</small></article>
+<article class="panel"><h2>Pha phổ CSI</h2><canvas id="phaseChart"></canvas><small>Radian · Tham chiếu mẫu đầu, không phải pha hít/thở</small></article>
+<article class="panel"><h2>Chu kỳ CSI ứng viên</h2><canvas id="cycleChart"></canvas><small>Khoảng giữa các đỉnh hợp lệ trong từng đoạn liên tục</small></article>
+<article class="panel"><h2>Phân bố nhịp thở</h2><canvas id="rrHist"></canvas><small>Thống kê mô tả trong cửa sổ; các ước lượng có thể chồng lấn</small></article>
+<article class="panel"><h2>Phân bố nhịp tim nhận được</h2><canvas id="hrHist"></canvas><small>Chưa phải phân bố khoảng thời gian giữa từng nhịp tim</small></article>
+<article class="panel"><h2>Tư thế RX báo theo thời gian</h2><canvas id="poseChart"></canvas><small>Nhận dạng từ RX, chưa xác minh nhãn thật</small></article>
+<article class="panel"><h2>Liên hệ HR–RR mô tả</h2><canvas id="scatterChart"></canvas><small>Trục X: RR, trục Y: HR trung bình cửa sổ gần 60 giây · Tối đa một cặp mỗi 60 giây · Đồng bộ ước tính</small></article>
+</section><section class="review"><h2>Sự kiện và trạng thái</h2><pre id="events">Chưa có sự kiện</pre><p id="diagnostics"></p></section>
+<footer>Không dùng kết quả để tự chẩn đoán, thay thuốc hoặc thay thế theo dõi của người điều trị. Các mẫu thiếu được giữ thành khoảng trống.</footer></main><script src="/app.js"></script></body></html>

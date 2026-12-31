@@ -1,0 +1,1 @@
+Ví dụ SYNTHETIC: assessment_synthetic.json là kết quả 1 giây; review_5min_synthetic.json là thống kê 5 phút, không gọi Qwen. chart_snapshot_synthetic.json là dữ liệu nội bộ cho hình, không gửi MQTT. figures_demo/ tạo từ 361 bước mô phỏng, không phải đo thực tế.

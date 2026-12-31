@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "edgeAI.v3.schema.json",
+  "title": "Kết quả edgeAI mỗi giây và nhận xét 5 phút",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "3.0"
+        },
+        "subject_id": {
+          "type": "string"
+        },
+        "device_id": {
+          "type": "string"
+        },
+        "hub_session": {
+          "type": "string"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "\\+07:00$"
+        },
+        "data_origin": {
+          "enum": [
+            "LIVE",
+            "SYNTHETIC",
+            "REPLAY"
+          ]
+        },
+        "type": {
+          "const": "assessment"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "datetime_local": {
+          "type": "string"
+        },
+        "action": {
+          "enum": [
+            "NAM",
+            "NGOI",
+            "DUNG",
+            "DI_BO",
+            "NGA",
+            "DANG_NGA",
+            "CHUA_RO"
+          ]
+        },
+        "action_stable_s": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rr_window_mixed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "assessment_state": {
+          "enum": [
+            "DU_DIEU_KIEN",
+            "SO_BO",
+            "CHUA_DANH_GIA"
+          ]
+        },
+        "respiration": {
+          "$ref": "#/$defs/channel"
+        },
+        "heart_rate": {
+          "$ref": "#/$defs/channel"
+        },
+        "data_updated": {
+          "type": "object",
+          "properties": {
+            "respiration": {
+              "type": "boolean"
+            },
+            "heart_rate": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "respiration",
+            "heart_rate"
+          ],
+          "additionalProperties": false
+        },
+        "source_keys": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "version",
+        "subject_id",
+        "device_id",
+        "hub_session",
+        "timestamp",
+        "data_origin",
+        "type",
+        "seq",
+        "datetime_local",
+        "action",
+        "action_stable_s",
+        "rr_window_mixed",
+        "assessment_state",
+        "respiration",
+        "heart_rate",
+        "data_updated",
+        "source_keys"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "3.0"
+        },
+        "subject_id": {
+          "type": "string"
+        },
+        "device_id": {
+          "type": "string"
+        },
+        "hub_session": {
+          "type": "string"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "\\+07:00$"
+        },
+        "data_origin": {
+          "enum": [
+            "LIVE",
+            "SYNTHETIC",
+            "REPLAY"
+          ]
+        },
+        "type": {
+          "const": "review"
+        },
+        "report_id": {
+          "type": "string"
+        },
+        "window_start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "\\+07:00$"
+        },
+        "window_end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "\\+07:00$"
+        },
+        "duration_s": {
+          "const": 300
+        },
+        "time_basis": {
+          "const": "PC_MONOTONIC_ANCHORED_UTC_PLUS_07"
+        },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "observed_s": {
+              "type": "number",
+              "minimum": 0
+            },
+            "missing_s": {
+              "type": "number",
+              "minimum": 0
+            },
+            "skipped_windows": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "observed_s",
+            "missing_s",
+            "skipped_windows"
+          ],
+          "additionalProperties": false
+        },
+        "statistics_method": {
+          "const": "TIME_WEIGHTED_RECEIVED_VALUES_NOT_INDEPENDENT_MEASUREMENTS"
+        },
+        "findings_by_action": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "string"
+              },
+              "duration_s": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 300
+              },
+              "respiration": {
+                "$ref": "#/$defs/stats"
+              },
+              "heart_rate": {
+                "$ref": "#/$defs/stats"
+              }
+            },
+            "required": [
+              "action",
+              "duration_s",
+              "respiration",
+              "heart_rate"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "summary": {
+          "type": "string"
+        },
+        "ai_review": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            },
+            "processing_ms": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "error": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "model",
+            "processing_ms"
+          ],
+          "additionalProperties": false
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "version",
+        "subject_id",
+        "device_id",
+        "hub_session",
+        "timestamp",
+        "data_origin",
+        "type",
+        "report_id",
+        "window_start",
+        "window_end",
+        "duration_s",
+        "time_basis",
+        "coverage",
+        "statistics_method",
+        "findings_by_action",
+        "summary",
+        "ai_review",
+        "limitations"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "channel": {
+      "type": "object",
+      "properties": {
+        "rate_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "low_limit_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "high_limit_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rate_status": {
+          "enum": [
+            "THO_NHANH",
+            "THO_CHAM",
+            "TIM_NHANH",
+            "TIM_CHAM",
+            "TRONG_NGUONG_CAU_HINH",
+            "CHUA_CO_NGUONG_CA_NHAN",
+            "CHUA_DU_DU_LIEU"
+          ]
+        },
+        "regularity": {
+          "enum": [
+            "NGHI_NGO_KHONG_DEU",
+            "CHUA_PHAT_HIEN_BAT_THUONG",
+            "CHUA_DU_DU_LIEU"
+          ]
+        },
+        "assessment_state": {
+          "enum": [
+            "DU_DIEU_KIEN",
+            "SO_BO",
+            "CHUA_DANH_GIA"
+          ]
+        },
+        "fresh": {
+          "type": "boolean"
+        },
+        "age_ms": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "raw_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "held": {
+          "type": "boolean"
+        },
+        "regularity_reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "rate_bpm",
+        "low_limit_bpm",
+        "high_limit_bpm",
+        "rate_status",
+        "regularity",
+        "assessment_state",
+        "fresh",
+        "age_ms",
+        "reasons"
+      ],
+      "additionalProperties": false
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "median_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "min_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rate_status": {
+          "enum": [
+            "THO_NHANH",
+            "THO_CHAM",
+            "TIM_NHANH",
+            "TIM_CHAM",
+            "TRONG_NGUONG_CAU_HINH",
+            "CHUA_CO_NGUONG_CA_NHAN",
+            "CHUA_DU_DU_LIEU"
+          ]
+        },
+        "assessment_state": {
+          "enum": [
+            "DU_DIEU_KIEN",
+            "SO_BO",
+            "CHUA_DANH_GIA"
+          ]
+        },
+        "low_limit_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "high_limit_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "regularity": {
+          "enum": [
+            "NGHI_NGO_KHONG_DEU",
+            "CHUA_PHAT_HIEN_BAT_THUONG",
+            "CHUA_DU_DU_LIEU"
+          ]
+        },
+        "valid_duration_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "assessed_duration_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "provisional_duration_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "above_limit_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "below_limit_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "above_limit_assessed_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "below_limit_assessed_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "longest_high_episode_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 300
+        },
+        "new_source_samples": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "median_bpm",
+        "min_bpm",
+        "max_bpm",
+        "rate_status",
+        "assessment_state",
+        "low_limit_bpm",
+        "high_limit_bpm",
+        "regularity",
+        "valid_duration_s",
+        "assessed_duration_s",
+        "provisional_duration_s",
+        "above_limit_s",
+        "below_limit_s",
+        "above_limit_assessed_s",
+        "below_limit_assessed_s",
+        "longest_high_episode_s",
+        "new_source_samples"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

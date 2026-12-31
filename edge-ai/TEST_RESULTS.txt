@@ -1,0 +1,129 @@
+EDGEAI 3.0 - 29/10/2026 - Linux x64 Python 3.12.14
+
+test_bad_csi_not_irregular_breathing (test_assessment.AssessmentTests.test_bad_csi_not_irregular_breathing) ... ok
+test_confirmation_10_seconds_unique_rr (test_assessment.AssessmentTests.test_confirmation_10_seconds_unique_rr) ... ok
+test_confirmation_needs_new_measurement_messages (test_assessment.AssessmentTests.test_confirmation_needs_new_measurement_messages) ... ok
+test_exact_rr_thresholds_not_high (test_assessment.AssessmentTests.test_exact_rr_thresholds_not_high) ... ok
+test_hr_regularities_always_unknown_for_bpm (test_assessment.AssessmentTests.test_hr_regularities_always_unknown_for_bpm) ... ok
+test_hr_rest_reference_and_walking_unknown (test_assessment.AssessmentTests.test_hr_rest_reference_and_walking_unknown) ... ok
+test_human_local_datetime (test_assessment.AssessmentTests.test_human_local_datetime) ... ok
+test_missing_rr_not_zero_or_normal (test_assessment.AssessmentTests.test_missing_rr_not_zero_or_normal) ... ok
+test_mixed_window_is_provisional_without_erasing_rr (test_assessment.AssessmentTests.test_mixed_window_is_provisional_without_erasing_rr) ... ok
+test_pose_change_resets_confirmation (test_assessment.AssessmentTests.test_pose_change_resets_confirmation) ... ok
+test_reference_hr_not_personal_validation (test_assessment.AssessmentTests.test_reference_hr_not_personal_validation) ... ok
+test_rr_low_boundary (test_assessment.AssessmentTests.test_rr_low_boundary) ... ok
+test_rx_session_change_resets_confirmation (test_assessment.AssessmentTests.test_rx_session_change_resets_confirmation) ... ok
+test_stale_pose_not_reused_for_hr (test_assessment.AssessmentTests.test_stale_pose_not_reused_for_hr) ... ok
+test_unsupported_pose_not_lying (test_assessment.AssessmentTests.test_unsupported_pose_not_lying) ... ok
+test_walk_no_invented_low_limit (test_assessment.AssessmentTests.test_walk_no_invented_low_limit) ... ok
+test_actions_have_separate_statistics (test_assessment.ReviewTests.test_actions_have_separate_statistics) ... ok
+test_all_missing_report_has_no_fake_normal (test_assessment.ReviewTests.test_all_missing_report_has_no_fake_normal) ... ok
+test_first_report_exactly_300_seconds_not_immediate (test_assessment.ReviewTests.test_first_report_exactly_300_seconds_not_immediate) ... ok
+test_high_episode_breaks_on_pose_change (test_assessment.ReviewTests.test_high_episode_breaks_on_pose_change) ... ok
+test_hr_samples_not_duplicated_as_1hz_measurements (test_assessment.ReviewTests.test_hr_samples_not_duplicated_as_1hz_measurements) ... ok
+test_no_backlog_burst_after_sleep (test_assessment.ReviewTests.test_no_backlog_burst_after_sleep) ... ok
+test_old_value_during_long_gap_not_300_seconds (test_assessment.ReviewTests.test_old_value_during_long_gap_not_300_seconds) ... ok
+test_summary_provisional_not_confirmed (test_assessment.ReviewTests.test_summary_provisional_not_confirmed) ... ok
+test_ai_missing_evidence (test_core.AIAndStorageTests.test_ai_missing_evidence) ... ok
+test_ai_missing_keys (test_core.AIAndStorageTests.test_ai_missing_keys) ... ok
+test_ai_unsupported_diagnosis (test_core.AIAndStorageTests.test_ai_unsupported_diagnosis) ... ok
+test_storage_roundtrip (test_core.AIAndStorageTests.test_storage_roundtrip) ... ok
+test_valid_ai (test_core.AIAndStorageTests.test_valid_ai) ... ok
+test_measurement_time_unknown (test_core.BandTests.test_measurement_time_unknown) ... ok
+test_millisecond_timestamp (test_core.BandTests.test_millisecond_timestamp) ... ok
+test_rate_limit_monotonic (test_core.BandTests.test_rate_limit_monotonic) ... ok
+test_suspect_not_erased (test_core.BandTests.test_suspect_not_erased) ... ok
+test_timezone (test_core.BandTests.test_timezone) ... ok
+test_bool_not_number (test_core.CodecTests.test_bool_not_number) ... ok
+test_clipping (test_core.CodecTests.test_clipping) ... ok
+test_held_with_observed_samples (test_core.CodecTests.test_held_with_observed_samples) ... ok
+test_invalid_csi_flag (test_core.CodecTests.test_invalid_csi_flag) ... ok
+test_invalid_length (test_core.CodecTests.test_invalid_length) ... ok
+test_invalid_spectrum_preserved (test_core.CodecTests.test_invalid_spectrum_preserved) ... ok
+test_json_nan_rejected (test_core.CodecTests.test_json_nan_rejected) ... ok
+test_legacy_result (test_core.CodecTests.test_legacy_result) ... ok
+test_missing_scale_rejected (test_core.CodecTests.test_missing_scale_rejected) ... ok
+test_nested_result (test_core.CodecTests.test_nested_result) ... ok
+test_nested_wave (test_core.CodecTests.test_nested_wave) ... ok
+test_no_observed_csi (test_core.CodecTests.test_no_observed_csi) ... ok
+test_nonfinite_out_null (test_core.CodecTests.test_nonfinite_out_null) ... ok
+test_phase_scale (test_core.CodecTests.test_phase_scale) ... ok
+test_scale_wave (test_core.CodecTests.test_scale_wave) ... ok
+test_spectrum_scale (test_core.CodecTests.test_spectrum_scale) ... ok
+test_conflicting_duplicate (test_core.EngineTests.test_conflicting_duplicate) ... ok
+test_delta_only_new (test_core.EngineTests.test_delta_only_new) ... ok
+test_duplicate_not_fresh (test_core.EngineTests.test_duplicate_not_fresh) ... ok
+test_empty_snapshot_valid_json (test_core.EngineTests.test_empty_snapshot_valid_json) ... ok
+test_foreign_device (test_core.EngineTests.test_foreign_device) ... ok
+test_held_not_new_rr (test_core.EngineTests.test_held_not_new_rr) ... ok
+test_history (test_core.EngineTests.test_history) ... ok
+test_hr_duplicate (test_core.EngineTests.test_hr_duplicate) ... ok
+test_hr_future_time (test_core.EngineTests.test_hr_future_time) ... ok
+test_hr_same_bpm_new_sample (test_core.EngineTests.test_hr_same_bpm_new_sample) ... ok
+test_hr_stale_time (test_core.EngineTests.test_hr_stale_time) ... ok
+test_hr_suspect_preserved (test_core.EngineTests.test_hr_suspect_preserved) ... ok
+test_missing_wave_gap (test_core.EngineTests.test_missing_wave_gap) ... ok
+test_new_session_clears (test_core.EngineTests.test_new_session_clears) ... ok
+test_no_fake_buzzer_state (test_core.EngineTests.test_no_fake_buzzer_state) ... ok
+test_out_of_order (test_core.EngineTests.test_out_of_order) ... ok
+test_packet_old_age (test_core.EngineTests.test_packet_old_age) ... ok
+test_retained (test_core.EngineTests.test_retained) ... ok
+test_retired_session_rejected (test_core.EngineTests.test_retired_session_rejected) ... ok
+test_source_legacy_device_assumed (test_core.EngineTests.test_source_legacy_device_assumed) ... ok
+test_spectrum_stale_not_compared (test_core.EngineTests.test_spectrum_stale_not_compared) ... ok
+test_stale_rr_null (test_core.EngineTests.test_stale_rr_null) ... ok
+test_threshold_above (test_core.EngineTests.test_threshold_above) ... ok
+test_threshold_exact (test_core.EngineTests.test_threshold_exact) ... ok
+test_unknown_pose_no_limit (test_core.EngineTests.test_unknown_pose_no_limit) ... ok
+test_wave_valid_coverage (test_core.EngineTests.test_wave_valid_coverage) ... ok
+test_wrap_uptime (test_core.EngineTests.test_wrap_uptime) ... ok
+test_flat (test_core.SignalTests.test_flat) ... ok
+test_gap_not_interpolated (test_core.SignalTests.test_gap_not_interpolated) ... ok
+test_known_sine (test_core.SignalTests.test_known_sine) ... ok
+test_sd_not_hrv (test_core.SignalTests.test_sd_not_hrv) ... ok
+test_read_closes_database_and_quotes_path (test_exports.ExportConnectionTests.test_read_closes_database_and_quotes_path) ... ok
+test_read_closes_on_invalid_json (test_exports.ExportConnectionTests.test_read_closes_on_invalid_json) ... ok
+test_read_closes_on_query_error (test_exports.ExportConnectionTests.test_read_closes_on_query_error) ... ok
+test_real_alarm_headers (test_firmware.FirmwareTests.test_real_alarm_headers) ... ok
+test_live_mqtt_one_hz (test_integration.IntegrationTests.test_live_mqtt_one_hz) ... ok
+test_llm_loopback_schema_and_failure (test_integration.IntegrationTests.test_llm_loopback_schema_and_failure) ... ok
+test_diagnosis_rejected (test_review_ai.ReviewAITests.test_diagnosis_rejected) ... ok
+test_disabled_uses_algorithm_without_fake_llm (test_review_ai.ReviewAITests.test_disabled_uses_algorithm_without_fake_llm) ... ok
+test_http_schema_and_immutable_statistics (test_review_ai.ReviewAITests.test_http_schema_and_immutable_statistics) ... ok
+test_network_error_preserves_statistics (test_review_ai.ReviewAITests.test_network_error_preserves_statistics) ... ok
+test_unseen_number_rejected (test_review_ai.ReviewAITests.test_unseen_number_rejected) ... ok
+test_chart_logic (test_web.WebTests.test_chart_logic) ... ok
+test_existing_interpreter_probe_is_real (test_windows_setup.WindowsSetupTests.test_existing_interpreter_probe_is_real) ... ok
+test_missing_command_and_store_alias_do_not_crash (test_windows_setup.WindowsSetupTests.test_missing_command_and_store_alias_do_not_crash) ... ok
+test_model_tags_endpoint_does_not_keep_chat_path (test_windows_setup.WindowsSetupTests.test_model_tags_endpoint_does_not_keep_chat_path) ... ok
+test_path_with_spaces_is_single_subprocess_argument (test_windows_setup.WindowsSetupTests.test_path_with_spaces_is_single_subprocess_argument) ... ok
+test_supported_64bit_python_accepted (test_windows_setup.WindowsSetupTests.test_supported_64bit_python_accepted) ... ok
+test_unsupported_or_32bit_python_rejected (test_windows_setup.WindowsSetupTests.test_unsupported_or_32bit_python_rejected) ... ok
+test_windows_launchers_do_not_depend_on_current_folder (test_windows_setup.WindowsSetupTests.test_windows_launchers_do_not_depend_on_current_folder) ... ok
+
+----------------------------------------------------------------------
+Ran 100 tests in 9.935s
+
+OK
+
+5-minute actual wall-time synthetic loopback:
+TEST_SYNTHETIC_LOOPBACK elapsed=0s
+TEST_SYNTHETIC_LOOPBACK elapsed=60s
+TEST_SYNTHETIC_LOOPBACK elapsed=120s
+TEST_SYNTHETIC_LOOPBACK elapsed=180s
+TEST_SYNTHETIC_LOOPBACK elapsed=240s
+TEST_SYNTHETIC_LOOPBACK elapsed=300s
+{
+  "status": "PASS",
+  "origin": "SYNTHETIC_LOOPBACK_NOT_REAL_MEASUREMENTS",
+  "assessment_packets": 307,
+  "review_packets": 1,
+  "llm_mock_calls": 1,
+  "median_publish_gap_s": 0.9999229420002393,
+  "max_publish_gap_s": 1.040657323999767,
+  "first_review_after_s": 300.00017828399996
+}
+
+Schema v3: waiting, assessment, review validated with jsonschema.
+Windows x64/Python 3.13 wheel resolution: PASS (simulated target, not Windows execution).
+Demo 361 steps: 361 assessment, 1 review, 3490 wave samples, 7 PNG + 7 SVG.

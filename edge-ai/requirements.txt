@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+paho-mqtt==2.1.0
+# Compatible with Windows 10 and Python 3.11-3.13.
+bleak==1.1.1
+matplotlib==3.10.8

@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "edgeAI.v1.schema.json",
+  "title": "Khung tổng hợp edgeAI",
+  "type": "object",
+  "required": [
+    "schema",
+    "type",
+    "seq",
+    "hub_session",
+    "generated_at",
+    "generated_ms",
+    "data_origin",
+    "identity",
+    "sources",
+    "window",
+    "respiration",
+    "heart_rate",
+    "motion",
+    "quality",
+    "comparison",
+    "alert",
+    "charts",
+    "events",
+    "ai_review",
+    "data_updated",
+    "diagnostics"
+  ],
+  "properties": {
+    "schema": {
+      "const": "edgeAI.v1"
+    },
+    "type": {
+      "const": "combined_analysis"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "hub_session": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "generated_ms": {
+      "type": "integer"
+    },
+    "data_origin": {
+      "enum": [
+        "LIVE",
+        "SYNTHETIC",
+        "REPLAY"
+      ]
+    },
+    "identity": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "object",
+      "required": [
+        "respiration_topic",
+        "heart_rate_topic",
+        "rx_session",
+        "rx_seq",
+        "hr_session",
+        "hr_seq",
+        "rr_received_at",
+        "hr_received_at",
+        "rr_receive_age_ms",
+        "hr_receive_age_ms",
+        "hr_measurement_time",
+        "alignment_method",
+        "alignment_status",
+        "rx_device_assumed"
+      ]
+    },
+    "window": {
+      "type": "object",
+      "required": [
+        "start",
+        "end",
+        "duration_s",
+        "rr_valid_count",
+        "hr_valid_count",
+        "rr_source_window_s"
+      ]
+    },
+    "respiration": {
+      "type": "object",
+      "required": [
+        "rr_raw_bpm",
+        "rr_display_bpm",
+        "rr_last_received_bpm",
+        "rr_postprocessed_bpm",
+        "postprocessing_method",
+        "frequency_hz",
+        "period_from_rr_s",
+        "rate_state",
+        "regularity_state",
+        "statistics",
+        "trend",
+        "csi_cycles"
+      ]
+    },
+    "heart_rate": {
+      "type": "object",
+      "required": [
+        "latest_bpm",
+        "last_received_bpm",
+        "unit",
+        "decode_status",
+        "measurement_freshness",
+        "rate_state",
+        "statistics",
+        "trend"
+      ]
+    },
+    "motion": {
+      "type": "object",
+      "required": [
+        "action_rx",
+        "pose_age_s",
+        "latest_ax_g",
+        "latest_ay_g",
+        "latest_az_g",
+        "motion_index_g",
+        "motion_state"
+      ]
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "overall_state",
+        "rx_signal_good",
+        "rx_csi_pct",
+        "wave_received_samples",
+        "wave_expected_samples",
+        "wave_coverage_pct",
+        "wave_observed_span_s",
+        "wave_coverage_observed_span_pct",
+        "wave_window_ready",
+        "max_wave_gap_ms",
+        "hr_received_count",
+        "max_hr_receive_gap_ms",
+        "reasons"
+      ]
+    },
+    "comparison": {
+      "type": "object"
+    },
+    "alert": {
+      "type": "object",
+      "required": [
+        "policy",
+        "rr_upper_limits_bpm",
+        "active_rr_upper_limit_bpm",
+        "rr_above_limit",
+        "level",
+        "reasons",
+        "esp3_reported"
+      ]
+    },
+    "charts": {
+      "type": "object",
+      "required": [
+        "update_mode",
+        "rr",
+        "hr",
+        "wave",
+        "spectrum"
+      ]
+    },
+    "events": {
+      "type": "array"
+    },
+    "ai_review": {
+      "type": "object",
+      "required": [
+        "status",
+        "method",
+        "model",
+        "analyzed_at",
+        "input_snapshot_seq",
+        "summary",
+        "findings",
+        "suggested_checks",
+        "limitations",
+        "processing_ms"
+      ]
+    },
+    "data_updated": {
+      "type": "object"
+    },
+    "diagnostics": {
+      "type": "object"
+    }
+  }
+}

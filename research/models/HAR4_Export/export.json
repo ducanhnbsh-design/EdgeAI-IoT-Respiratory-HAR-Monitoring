@@ -1,0 +1,25 @@
+{
+  "model_id": "e5fec74372a1e02b",
+  "trees": 64,
+  "nodes": 18436,
+  "leaves": 9250,
+  "node_table_bytes": 294976,
+  "leaf_table_bytes": 296000,
+  "roots_bytes": 128,
+  "feature_count": 24,
+  "class_order": [
+    "NAM",
+    "NGOI",
+    "DUNG",
+    "DI_BO"
+  ],
+  "threshold_type": "double",
+  "probability_type": "double",
+  "heap_allocations_in_predict": 0,
+  "rr_model_id": "43d7565201aa3a34",
+  "har4_source_joblib_sha256": "762cab2c08a9c5bd8f57e3fef4866ee1eca48ab446b2a6b0ee30ba2de23abee9",
+  "destinations": [
+    "RX_Waist_ML501",
+    "RX_Phu_S3_MPU_ML501"
+  ]
+}

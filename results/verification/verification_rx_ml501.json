@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "Giữ nguyên toàn bộ sáu sketch trước khi thêm RX mới",
+      "passed": true,
+      "files": 70
+    },
+    {
+      "check": "RX_Waist_ML501 dùng RR vừa học",
+      "passed": true,
+      "header": "rr_model.h"
+    },
+    {
+      "check": "RX_Waist_ML501 dùng RR vừa học",
+      "passed": true,
+      "header": "rr_config.h"
+    },
+    {
+      "check": "RX_Waist_ML501 dùng HAR4 vừa học",
+      "passed": true
+    },
+    {
+      "check": "RX_Waist_ML501 gọi hàm HAR4 thật trong đường lấy mẫu",
+      "passed": true
+    },
+    {
+      "check": "RX_Waist_ML501 giữ nguyên bộ trích 24/36 đặc trưng",
+      "passed": true
+    },
+    {
+      "check": "RX_Phu_S3_MPU_ML501 dùng RR vừa học",
+      "passed": true,
+      "header": "rr_model.h"
+    },
+    {
+      "check": "RX_Phu_S3_MPU_ML501 dùng RR vừa học",
+      "passed": true,
+      "header": "rr_config.h"
+    },
+    {
+      "check": "RX_Phu_S3_MPU_ML501 dùng HAR4 vừa học",
+      "passed": true
+    },
+    {
+      "check": "RX_Phu_S3_MPU_ML501 gọi hàm HAR4 thật trong đường lấy mẫu",
+      "passed": true
+    },
+    {
+      "check": "RX_Phu_S3_MPU_ML501 giữ nguyên bộ trích 24/36 đặc trưng",
+      "passed": true
+    },
+    {
+      "check": "Cửa sổ HAR kiểm tra đúng tập dùng huấn luyện",
+      "passed": true
+    },
+    {
+      "check": "C++ HAR4 khớp scikit-learn trên toàn bộ đặc trưng",
+      "passed": true,
+      "windows": 13943,
+      "max_probability_error": 0.0
+    },
+    {
+      "check": "Đặc trưng HAR4 C++ từ ACC gốc khớp Python",
+      "passed": true,
+      "max_feature_error": 0.0
+    },
+    {
+      "check": "HAR4 nhúng khớp Python trên đặc trưng C++",
+      "passed": true,
+      "windows": 13943
+    },
+    {
+      "check": "Độ nhạy sai số số học trích đặc trưng",
+      "passed": true,
+      "classification_differences": 0,
+      "windows": 13943,
+      "note": "Khác biệt ở ngưỡng chia cây được công bố; không sửa nhãn"
+    },
+    {
+      "check": "Luồng mg của RX khớp Python tương ứng",
+      "passed": true,
+      "windows": 13943,
+      "max_probability_error": 0.0
+    },
+    {
+      "check": "Ảnh hưởng lượng tử hóa mg so với ACC gốc",
+      "passed": true,
+      "changed_predictions": 0,
+      "windows": 13943,
+      "max_input_change_g": 0.0,
+      "note": "Đối chiếu mô hình final; không phải kết quả kiểm tra độc lập mới"
+    },
+    {
+      "check": "C++ RR501 khớp mô hình đã lưu",
+      "passed": true,
+      "files": 501,
+      "max_error_bpm": 1.425115499387175e-06
+    },
+    {
+      "check": "updateHAR thật: đủ 50 mẫu, reset khi mất ACC/đứt thời gian; FSM ngã cũ",
+      "passed": true
+    },
+    {
+      "check": "UUID/schema metadata khớp trên hai RX và ESP3",
+      "passed": true
+    },
+    {
+      "check": "ESP3 metadata giữ nguyên chính sách còi",
+      "passed": true
+    },
+    {
+      "check": "ID đúng phiên; thiếu metadata và history không giả ID; JSON dưới 2048 byte",
+      "passed": true
+    }
+  ],
+  "physical_board_tested": false,
+  "scope": "Parity/export, quantization and host integration; not clinical accuracy or board timing"
+}

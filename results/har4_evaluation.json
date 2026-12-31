@@ -1,0 +1,94 @@
+{
+  "task": "HAR4_OFFLINE_NOT_DEPLOYED",
+  "input": "50 original ACC samples in g; 24 features, no resampling",
+  "training_files": 456,
+  "windows": 13943,
+  "people": 9,
+  "rr_training_corpus_files": 501,
+  "labels": [
+    "NAM",
+    "NGOI",
+    "DUNG",
+    "DI_BO"
+  ],
+  "parameters": {
+    "n_estimators": 64,
+    "max_depth": 10,
+    "min_samples_leaf": 4,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "weighting": "inverse windows per training file, balanced classes",
+  "validation": "leave-one-person-out, fixed parameters, no file overlap",
+  "accuracy": 0.6477802481531951,
+  "balanced_accuracy": 0.6565762481227839,
+  "confusion_matrix": [
+    [
+      2532,
+      1292,
+      528,
+      73
+    ],
+    [
+      304,
+      2183,
+      768,
+      178
+    ],
+    [
+      340,
+      578,
+      2038,
+      54
+    ],
+    [
+      170,
+      468,
+      158,
+      2279
+    ]
+  ],
+  "classification": {
+    "NAM": {
+      "precision": 0.7567244471010162,
+      "recall": 0.5722033898305084,
+      "f1-score": 0.651653583837344,
+      "support": 4425.0
+    },
+    "NGOI": {
+      "precision": 0.4828577748285777,
+      "recall": 0.6358869793183805,
+      "f1-score": 0.5489062107115916,
+      "support": 3433.0
+    },
+    "DUNG": {
+      "precision": 0.5836197021764032,
+      "recall": 0.6770764119601329,
+      "f1-score": 0.6268840356813288,
+      "support": 3010.0
+    },
+    "DI_BO": {
+      "precision": 0.8819659442724458,
+      "recall": 0.7411382113821138,
+      "f1-score": 0.805442657713377,
+      "support": 3075.0
+    },
+    "accuracy": 0.6477802481531951,
+    "macro avg": {
+      "precision": 0.6762919670946107,
+      "recall": 0.6565762481227839,
+      "f1-score": 0.6582216219859104,
+      "support": 13943.0
+    },
+    "weighted avg": {
+      "precision": 0.6795450764969697,
+      "recall": 0.6477802481531951,
+      "f1-score": 0.6549249981870885,
+      "support": 13943.0
+    }
+  },
+  "raw_verified_windows": 13943,
+  "physiological_validation": false,
+  "firmware_changed": false
+}

@@ -1,0 +1,87 @@
+{
+  "data_zip": "data/raw_data.zip",
+  "subject_aliases": "data/subject_aliases.json",
+  "window_seconds": 60,
+  "report_hop_seconds": 1,
+  "minimum_recording_seconds": 59.8,
+  "target_mount": "Shoulder_Waist",
+  "minimum_csi_fraction": 0.3,
+  "minimum_acc_fraction": 0.3,
+  "minimum_nonempty_fraction": 0.3,
+  "good_csi_fraction": 0.75,
+  "good_acc_fraction": 0.8,
+  "good_motion_sd_g": 0.06,
+  "good_motion_diff_g": 0.035,
+  "degraded_sample_weight": 0.45,
+  "random_seed": 42,
+  "rrgt_status": "RRGT do nguoi dung xac nhan da kiem chung; giu nguyen nhan, khong uoc luong lai",
+  "candidates": [
+    {
+      "name": "RF32_D5_WEIGHTED",
+      "algorithm": "RandomForest",
+      "n_estimators": 32,
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "weighted": true
+    },
+    {
+      "name": "ET32_D5_WEIGHTED",
+      "algorithm": "ExtraTrees",
+      "n_estimators": 32,
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "weighted": true
+    },
+    {
+      "name": "ET64_D7_WEIGHTED",
+      "algorithm": "ExtraTrees",
+      "n_estimators": 64,
+      "max_depth": 7,
+      "min_samples_leaf": 3,
+      "weighted": true
+    },
+    {
+      "name": "ET64_D7",
+      "algorithm": "ExtraTrees",
+      "n_estimators": 64,
+      "max_depth": 7,
+      "min_samples_leaf": 3,
+      "weighted": false
+    },
+    {
+      "name": "RF64_D8_WEIGHTED",
+      "algorithm": "RandomForest",
+      "n_estimators": 64,
+      "max_depth": 8,
+      "min_samples_leaf": 2,
+      "weighted": true
+    },
+    {
+      "name": "ET96_D10_WEIGHTED",
+      "algorithm": "ExtraTrees",
+      "n_estimators": 96,
+      "max_depth": 10,
+      "min_samples_leaf": 2,
+      "weighted": true
+    },
+    {
+      "name": "DSP_RF32_D5_WEIGHTED",
+      "algorithm": "RandomForest",
+      "n_estimators": 32,
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "weighted": true,
+      "residual": true
+    },
+    {
+      "name": "DSP_ET64_D7_WEIGHTED",
+      "algorithm": "ExtraTrees",
+      "n_estimators": 64,
+      "max_depth": 7,
+      "min_samples_leaf": 3,
+      "weighted": true,
+      "residual": true
+    }
+  ],
+  "dataset_catalog": "data/records.csv"
+}

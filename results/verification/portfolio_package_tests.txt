@@ -1,0 +1,9 @@
+Curated package check (local software environment, 2026-12-31)
+
+Command, executed in edge-ai/:
+python -m unittest discover -s tests -p 'test_*.py'
+
+Observed result: 90 tests ran; OK.
+Scope: selected Python and local web tests, including the supplied Node chart test.
+Not run: physical hardware tests, fresh Arduino compilation, MQTT live integration,
+Firebase deployment, full reproduction of training on the excluded private dataset.

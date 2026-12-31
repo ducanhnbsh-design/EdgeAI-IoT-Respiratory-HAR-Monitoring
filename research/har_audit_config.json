@@ -1,0 +1,9 @@
+{
+  "nominal_fs_hz": 50,
+  "window_samples": 50,
+  "hop_samples": 50,
+  "minimum_interval_ms": 10.0,
+  "maximum_interval_ms": 30.0,
+  "span_relative_tolerance": 0.15,
+  "maximum_absolute_acc_g": 4.0
+}

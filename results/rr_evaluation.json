@@ -1,0 +1,19 @@
+{
+  "schema": "RR60_UNIFIED_v1",
+  "window_seconds": 60,
+  "report_hop_seconds": 1,
+  "audited_csv": 737,
+  "n_training_files": 501,
+  "n_evaluation_files": 480,
+  "n_known_people": 9,
+  "unknown_identity_fit_only": 21,
+  "nested_loso": {
+    "mae_bpm": 2.9870596357481616,
+    "rmse_bpm": 4.097895571594229
+  },
+  "median_loso": {
+    "mae_bpm": 3.3666666666666667,
+    "rmse_bpm": 4.502314219746699
+  },
+  "macro_person_mae_bpm": 2.727320078152518
+}

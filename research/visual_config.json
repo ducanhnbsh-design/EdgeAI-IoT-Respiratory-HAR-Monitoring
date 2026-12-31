@@ -1,0 +1,11 @@
+{
+  "fs_filtered_hz": 10,
+  "minimum_bpm": 6,
+  "maximum_bpm": 40,
+  "prominence_floor": 0.05,
+  "prominence_mad_multiplier": 0.35,
+  "statistics_seconds": 5,
+  "minimum_cycles_per_record": 3,
+  "cycle_ema_alpha": 0.35,
+  "channel_disagreement_scale_bpm": 3.0
+}

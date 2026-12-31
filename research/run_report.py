@@ -1,0 +1,2 @@
+from export_figures import main
+if __name__=="__main__":main()

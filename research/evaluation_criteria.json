@@ -1,0 +1,17 @@
+{
+  "absolute_thresholds_bpm": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "relative_thresholds_pct": [
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "joint_absolute_bpm": 2.0,
+  "joint_relative_pct": 10.0,
+  "status": "Engineering exploration; not a medical acceptance standard"
+}
